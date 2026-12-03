@@ -1,3 +1,13 @@
+## [1.1.161](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.160...1.1.161) (2026-12-03)
+
+### Dependency updates
+
+* **core-deps:** update node.js to 26.14 ([d67c5b2](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/d67c5b22889bc051a8a97b36c4db7fda66ba3786))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([4cb906c](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/4cb906cebf6a9091467144d9b5d0ba8c39870a3f))
+
 ## [1.1.160](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.159...1.1.160) (2026-11-19)
 
 ### Dependency updates
