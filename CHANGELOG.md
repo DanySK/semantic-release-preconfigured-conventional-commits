@@ -1,3 +1,9 @@
+## [1.1.163](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.162...1.1.163) (2026-12-10)
+
+### Dependency updates
+
+* **core-deps:** update dependency semantic-release to v26.0.2 ([e0cbfdb](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/e0cbfdb8faba715562c33ee09d50929b928e1537))
+
 ## [1.1.162](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.161...1.1.162) (2026-12-10)
 
 ### Dependency updates
