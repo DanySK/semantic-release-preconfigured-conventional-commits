@@ -1,3 +1,9 @@
+## [1.1.162](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.161...1.1.162) (2026-12-10)
+
+### Dependency updates
+
+* **core-deps:** update node.js to 26.15 ([40c538d](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/40c538d59c32c4d05cf4f033fb40dea6b7ea3796))
+
 ## [1.1.161](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.160...1.1.161) (2026-12-03)
 
 ### Dependency updates
