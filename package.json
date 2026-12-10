@@ -38,10 +38,10 @@
     "@semantic-release/npm": "13.2.0"
   },
   "peerDependencies": {
-    "semantic-release": "26.0.1"
+    "semantic-release": "26.0.2"
   },
   "devDependencies": {
-    "semantic-release": "26.0.1"
+    "semantic-release": "26.0.2"
   },
   "engines": {
     "node": "26.15"
