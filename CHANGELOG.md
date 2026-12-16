@@ -1,3 +1,15 @@
+## [1.1.164](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.163...1.1.164) (2026-12-16)
+
+### Dependency updates
+
+* **core-deps:** update dependency @semantic-release/git to v12 ([077b8c6](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/077b8c6503e7873f85129d54d92c7d300f130325))
+* **core-deps:** update dependency @semantic-release/github to v13 ([#414](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/issues/414)) ([117ace9](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/117ace9e85431f6cf94c05ce7975ec1efa205c34))
+* **core-deps:** update dependency @semantic-release/release-notes-generator to v15 ([7cf12e8](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/7cf12e8d781c29d68e17bd9dfe548d985261ab5c))
+
+### Build and continuous integration
+
+* **deps:** update mikefarah/yq action to v4.55.1 ([1640f08](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/1640f083bdc7e31390db9e3c3920d72237c5e7c7))
+
 ## [1.1.163](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.162...1.1.163) (2026-12-10)
 
 ### Dependency updates
