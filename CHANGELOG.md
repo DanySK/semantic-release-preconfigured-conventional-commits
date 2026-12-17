@@ -1,3 +1,9 @@
+## [1.1.167](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.166...1.1.167) (2026-12-17)
+
+### Dependency updates
+
+* **core-deps:** update dependency @semantic-release/release-notes-generator to v15.0.1 ([131ec5c](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/131ec5c6007a37b61b1dce440d60b19c87108885))
+
 ## [1.1.166](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.165...1.1.166) (2026-12-16)
 
 ### Dependency updates
