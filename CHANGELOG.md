@@ -1,3 +1,9 @@
+## [1.1.168](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.167...1.1.168) (2026-12-22)
+
+### Dependency updates
+
+* **core-deps:** update semantic-release monorepo ([9ae958a](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/commit/9ae958a18c4b33ed7e1b4eb934708490ffd69342))
+
 ## [1.1.167](https://github.com/DanySK/semantic-release-preconfigured-conventional-commits/compare/1.1.166...1.1.167) (2026-12-17)
 
 ### Dependency updates
